@@ -18,7 +18,7 @@ hero:
     - cover/aerial-1.jpg
     - cover/lakeside.jpg
 
-# 四座 Villa 總覽的空拍圖。每棟在圖上的位置寫在各棟檔案的 map_area。
+# 四座 Villa 總覽上方的空拍圖
 map_photo: cover/aerial-1.jpg
 
 contact:

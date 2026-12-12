@@ -390,35 +390,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .villa-map-figure { position: relative; align-self: start; }
 .villa-map-figure img { width: 100%; border-radius: var(--radius); }
 
-.villa-map-area {
-  position: absolute;
-  border: 1.5px solid rgb(255 255 255 / 0.75);
-  border-radius: 2px;
-  transition: background-color 0.25s var(--ease), border-color 0.25s var(--ease);
-}
-.villa-map-area[data-active='true'],
-.villa-map-area:hover {
-  border-color: #fff;
-  background: color-mix(in srgb, var(--villa) 55%, transparent);
-}
-.villa-map-label {
-  position: absolute;
-  right: calc(100% + 10px);
-  top: 50%;
-  transform: translateY(-50%);
-  padding: 0.2em 0.7em;
-  background: var(--paper);
-  color: var(--villa);
-  font-size: var(--step-0);
-  white-space: nowrap;
-  border-radius: var(--radius);
-  opacity: 0;
-  transition: opacity 0.2s;
-  pointer-events: none;
-}
-.villa-map-area[data-active='true'] .villa-map-label,
-.villa-map-area:hover .villa-map-label { opacity: 1; }
-
 .villa-index { display: grid; gap: 0.25rem; align-content: start; }
 .villa-index a {
   display: grid;
@@ -431,12 +402,11 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   border-radius: 0 var(--radius) var(--radius) 0;
   transition: background-color 0.2s;
 }
-.villa-index li[data-active='true'] a { background: var(--paper-deep); }
+.villa-index a:hover { background: var(--paper-deep); }
 .villa-index-photo { width: 64px; height: 64px; object-fit: cover; border-radius: 2px; }
 .villa-index-text { display: grid; }
 .villa-index-name { font-size: var(--step-1); color: var(--villa); line-height: 1.4; white-space: nowrap; }
 .villa-index-meta { font-size: var(--step--1); color: var(--ink-soft); }
-.villa-map-hint { font-size: var(--step--1); color: var(--ink-soft); }
 
 @media (min-width: 640px) {
   .villa-index { grid-template-columns: 1fr 1fr; gap: 0.5rem 1rem; }

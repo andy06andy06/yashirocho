@@ -45,10 +45,6 @@ villas:
     zh: "看這一棟"
     en: "View this villa"
     ja: "この棟を見る"
-  map_hint:
-    zh: "點選空拍圖上的建築，或從下方清單進入各棟。"
-    en: "Tap a building on the aerial photo, or choose from the list."
-    ja: "空撮写真の建物、またはリストから各棟をご覧ください。"
   pets_label:
     zh: "毛孩"
     en: "Pets"
